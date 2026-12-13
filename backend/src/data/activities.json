@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "farmId": 1,
+    "activityType": "Land Preparation",
+    "cropId": 1,
+    "livestockId": null,
+    "date": "2026-01-05",
+    "description": "Tractor plowing and rotavating sweet corn plot",
+    "laborCost": 2500.00,
+    "status": "Completed"
+  },
+  {
+    "id": 2,
+    "farmId": 1,
+    "activityType": "Planting",
+    "cropId": 1,
+    "livestockId": null,
+    "date": "2026-01-10",
+    "description": "Seeding sweet corn and basal vermicompost dressing",
+    "laborCost": 1600.00,
+    "status": "Completed"
+  },
+  {
+    "id": 3,
+    "farmId": 1,
+    "activityType": "Weeding & Cultivation",
+    "cropId": 1,
+    "livestockId": null,
+    "date": "2026-02-02",
+    "description": "Off-barring and hand weeding along ridges",
+    "laborCost": 1200.00,
+    "status": "Completed"
+  },
+  {
+    "id": 4,
+    "farmId": 1,
+    "activityType": "Spraying / Pest Control",
+    "cropId": 2,
+    "livestockId": null,
+    "date": "2026-02-05",
+    "description": "Neem oil application on bell peppers",
+    "laborCost": 600.00,
+    "status": "Completed"
+  },
+  {
+    "id": 5,
+    "farmId": 1,
+    "activityType": "Livestock Healthcare",
+    "cropId": null,
+    "livestockId": 1,
+    "date": "2026-02-15",
+    "description": "Veterinary inspection and deworming administration",
+    "laborCost": 350.00,
+    "status": "Completed"
+  },
+  {
+    "id": 6,
+    "farmId": 1,
+    "activityType": "Fertilizing",
+    "cropId": 1,
+    "livestockId": null,
+    "date": "2026-03-28",
+    "description": "Side-dressing corn plants before tasseling",
+    "laborCost": 1400.00,
+    "status": "Scheduled"
+  },
+  {
+    "id": 7,
+    "farmId": 1,
+    "activityType": "Harvesting",
+    "cropId": 1,
+    "livestockId": null,
+    "date": "2026-04-15",
+    "description": "Scheduled sweet corn ear harvesting and sorting",
+    "laborCost": 3000.00,
+    "status": "Scheduled"
+  }
+]

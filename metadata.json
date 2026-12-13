@@ -1,0 +1,6 @@
+{
+  "name": "FarmMIS - Farm Management Information System",
+  "description": "A centralized web-based farm management system for small-scale farmers to manage farms, crops, livestock, activities, inventory, and financial records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "farmId": 1,
+    "categoryId": 4,
+    "type": "Expense",
+    "amount": 3280.00,
+    "date": "2026-01-08",
+    "description": "Purchased 4 packs of Sweet Corn F1 seeds",
+    "reference": "OR-2026-001"
+  },
+  {
+    "id": 2,
+    "farmId": 1,
+    "categoryId": 5,
+    "type": "Expense",
+    "amount": 2800.00,
+    "date": "2026-01-10",
+    "description": "8 bags vermicompost for corn basal dressing",
+    "reference": "OR-2026-004"
+  },
+  {
+    "id": 3,
+    "farmId": 1,
+    "categoryId": 7,
+    "type": "Expense",
+    "amount": 4100.00,
+    "date": "2026-01-10",
+    "description": "Labor for plowing, bed harrowing and planting",
+    "reference": "PAY-0110"
+  },
+  {
+    "id": 4,
+    "farmId": 1,
+    "categoryId": 1,
+    "type": "Income",
+    "amount": 48000.00,
+    "date": "2026-01-22",
+    "description": "Harvest batch payment: 3,200 kg of tomato to Bukidnon Trading Post",
+    "reference": "INV-2026-088"
+  },
+  {
+    "id": 5,
+    "farmId": 1,
+    "categoryId": 9,
+    "type": "Expense",
+    "amount": 630.00,
+    "date": "2026-02-15",
+    "description": "Deworming and cattle health inspection fees",
+    "reference": "VET-092"
+  },
+  {
+    "id": 6,
+    "farmId": 1,
+    "categoryId": 2,
+    "type": "Income",
+    "amount": 15000.00,
+    "date": "2026-02-28",
+    "description": "Sale of 3 pure Anglo-Nubian goat kids for breeding stock",
+    "reference": "RCPT-3012"
+  }
+]

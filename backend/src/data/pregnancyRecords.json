@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "livestockId": 1,
+    "breedingDate": "2026-04-15",
+    "expectedDueDate": "2027-01-23",
+    "actualBirthDate": null,
+    "status": "Pregnant",
+    "sireInfo": "Brahman Sire #BR-402 (Artificial Insemination)",
+    "offspringCount": null,
+    "vetCheckDate": "2026-06-20",
+    "notes": "Confirmed via rectal palpation by Dr. Ramon Perez. Increase mineral and silage ration in third trimester."
+  },
+  {
+    "id": 2,
+    "livestockId": 3,
+    "breedingDate": "2026-08-10",
+    "expectedDueDate": "2027-01-07",
+    "actualBirthDate": null,
+    "status": "Pregnant",
+    "sireInfo": "Anglo-Nubian Buck #AN-12",
+    "offspringCount": null,
+    "vetCheckDate": "2026-09-25",
+    "notes": "Twin kids suspected on ultrasound. Prepare clean kidding pen."
+  },
+  {
+    "id": 3,
+    "livestockId": 5,
+    "breedingDate": "2026-05-01",
+    "expectedDueDate": "2026-08-23",
+    "actualBirthDate": "2026-08-22",
+    "status": "Delivered",
+    "sireInfo": "Large White Boar #LW-05",
+    "offspringCount": 9,
+    "vetCheckDate": "2026-08-15",
+    "notes": "Delivered 9 healthy piglets without complications."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "farmId": 1,
+    "tagNumber": "BOV-001",
+    "name": "Bella",
+    "type": "Cattle",
+    "breed": "Brahman Cross",
+    "birthDate": "2023-04-10",
+    "gender": "Female",
+    "status": "Healthy",
+    "notes": "Breeding dam, gentle temperament. Due for pregnancy check next month."
+  },
+  {
+    "id": 2,
+    "farmId": 1,
+    "tagNumber": "BOV-002",
+    "name": "Thunder",
+    "type": "Cattle",
+    "breed": "Brahman",
+    "birthDate": "2024-03-15",
+    "gender": "Male",
+    "status": "Healthy",
+    "notes": "Young bull calf, good weight gain."
+  },
+  {
+    "id": 3,
+    "farmId": 1,
+    "tagNumber": "CAP-101",
+    "name": "Daisy",
+    "type": "Goat",
+    "breed": "Anglo-Nubian",
+    "birthDate": "2024-08-20",
+    "gender": "Female",
+    "status": "Healthy",
+    "notes": "Dairy breed doe, high milk producer potential."
+  },
+  {
+    "id": 4,
+    "farmId": 2,
+    "tagNumber": "BOV-003",
+    "name": "Bessie",
+    "type": "Cattle",
+    "breed": "Simmental Cross",
+    "birthDate": "2023-11-01",
+    "gender": "Female",
+    "status": "Under Treatment",
+    "notes": "Recovering from minor foot rot, isolated in dry stall."
+  },
+  {
+    "id": 5,
+    "farmId": 3,
+    "tagNumber": "POR-201",
+    "name": "Pinky",
+    "type": "Swine",
+    "breed": "Landrace Cross",
+    "birthDate": "2025-05-12",
+    "gender": "Female",
+    "status": "Healthy",
+    "notes": "Free-range native cross for breeding."
+  }
+]

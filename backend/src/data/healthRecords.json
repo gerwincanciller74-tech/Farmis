@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "livestockId": 1,
+    "date": "2026-01-10",
+    "type": "Vaccination",
+    "description": "Annual Hemorrhagic Septicemia & FMD immunization",
+    "treatmentCost": 450.00,
+    "administeredBy": "Dr. Ramon Perez (Veterinarian)",
+    "nextDueDate": "2027-01-10",
+    "notes": "No adverse reaction observed."
+  },
+  {
+    "id": 2,
+    "livestockId": 1,
+    "date": "2026-02-15",
+    "type": "Deworming",
+    "description": "Broad-spectrum albendazole oral drench",
+    "treatmentCost": 180.00,
+    "administeredBy": "Juan dela Cruz",
+    "nextDueDate": "2026-08-15",
+    "notes": "Routine biannual deworming."
+  },
+  {
+    "id": 3,
+    "livestockId": 3,
+    "date": "2026-02-01",
+    "type": "Vaccination",
+    "description": "Enterotoxemia (pulpy kidney) booster",
+    "treatmentCost": 220.00,
+    "administeredBy": "Dr. Ramon Perez",
+    "nextDueDate": "2027-02-01",
+    "notes": "Goat healthy and active."
+  },
+  {
+    "id": 4,
+    "livestockId": 4,
+    "date": "2026-03-01",
+    "type": "Medical Treatment",
+    "description": "Hoof trimming, antiseptic copper sulfate footbath, and oxytetracycline spray",
+    "treatmentCost": 600.00,
+    "administeredBy": "Dr. Ramon Perez",
+    "nextDueDate": "2026-03-10",
+    "notes": "Swelling in left front claw decreasing."
+  }
+]

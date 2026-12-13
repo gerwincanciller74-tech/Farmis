@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "farmerId": 1,
+    "name": "Organic Vermicompost",
+    "category": "Fertilizer",
+    "quantity": 30,
+    "unit": "Bags (50kg)",
+    "unitCost": 350.00,
+    "reorderLevel": 10,
+    "supplier": "Bukidnon Organic Growers Union",
+    "notes": "Rich in beneficial soil microbes."
+  },
+  {
+    "id": 2,
+    "farmerId": 1,
+    "name": "Complete Fertilizer 14-14-14",
+    "category": "Fertilizer",
+    "quantity": 12,
+    "unit": "Bags (50kg)",
+    "unitCost": 1850.00,
+    "reorderLevel": 5,
+    "supplier": "Valley Agri-Supply",
+    "notes": "Granular inorganic base fertilizer."
+  },
+  {
+    "id": 3,
+    "farmerId": 1,
+    "name": "Sweet Corn Hybrid Seeds",
+    "category": "Seeds",
+    "quantity": 8,
+    "unit": "Packs (1kg)",
+    "unitCost": 820.00,
+    "reorderLevel": 3,
+    "supplier": "East-West Seed Dealer",
+    "notes": "High yield Sugar King F1 variety."
+  },
+  {
+    "id": 4,
+    "farmerId": 1,
+    "name": "Neem Oil Botanical Pesticide",
+    "category": "Pesticide",
+    "quantity": 6,
+    "unit": "Liters",
+    "unitCost": 420.00,
+    "reorderLevel": 4,
+    "supplier": "EcoPest Solutions",
+    "notes": "Certified organic repellent for worms and aphids."
+  },
+  {
+    "id": 5,
+    "farmerId": 1,
+    "name": "Livestock Mineral Salt Block",
+    "category": "Animal Feed",
+    "quantity": 4,
+    "unit": "Blocks (5kg)",
+    "unitCost": 380.00,
+    "reorderLevel": 2,
+    "supplier": "Northern Feed Mill",
+    "notes": "Trace minerals for ruminants."
+  },
+  {
+    "id": 6,
+    "farmerId": 2,
+    "name": "Certified Paddy Rice Seeds (Rc 222)",
+    "category": "Seeds",
+    "quantity": 10,
+    "unit": "Sacks (40kg)",
+    "unitCost": 1200.00,
+    "reorderLevel": 4,
+    "supplier": "PhilRice Station",
+    "notes": "Drought tolerant and high tillering capacity."
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "farmId": 1,
+    "cropId": 1,
+    "inputId": 1,
+    "quantityUsed": 8,
+    "dateUsed": "2026-01-10",
+    "notes": "Basal application of vermicompost during furrow preparation."
+  },
+  {
+    "id": 2,
+    "farmId": 1,
+    "cropId": 1,
+    "inputId": 3,
+    "quantityUsed": 4,
+    "dateUsed": "2026-01-10",
+    "notes": "Direct seeding of sweet corn 2 seeds per hill."
+  },
+  {
+    "id": 3,
+    "farmId": 1,
+    "cropId": 2,
+    "inputId": 4,
+    "quantityUsed": 2,
+    "dateUsed": "2026-02-05",
+    "notes": "Foliar neem spray against whiteflies and thrips."
+  }
+]

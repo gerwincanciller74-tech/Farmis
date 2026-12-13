@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "farmId": 1,
+    "name": "Sweet Corn",
+    "variety": "Sugar King F1",
+    "areaPlantedHectares": 1.5,
+    "plantingDate": "2026-01-10",
+    "expectedHarvestDate": "2026-04-15",
+    "actualHarvestDate": null,
+    "status": "Growing",
+    "yieldKg": null,
+    "notes": "Good germination rate, pest management ongoing."
+  },
+  {
+    "id": 2,
+    "farmId": 1,
+    "name": "Red Bell Pepper",
+    "variety": "Emperor F1",
+    "areaPlantedHectares": 0.8,
+    "plantingDate": "2026-01-20",
+    "expectedHarvestDate": "2026-05-10",
+    "actualHarvestDate": null,
+    "status": "Vegetative",
+    "yieldKg": null,
+    "notes": "Mulched beds under shade netting."
+  },
+  {
+    "id": 3,
+    "farmId": 1,
+    "name": "Tomato",
+    "variety": "Diamante Max",
+    "areaPlantedHectares": 0.5,
+    "plantingDate": "2025-10-15",
+    "expectedHarvestDate": "2026-01-15",
+    "actualHarvestDate": "2026-01-18",
+    "status": "Harvested",
+    "yieldKg": 3200,
+    "notes": "High yield season, sold to local cooperative market."
+  },
+  {
+    "id": 4,
+    "farmId": 2,
+    "name": "Yellow Corn",
+    "variety": "Pioneer 30T80",
+    "areaPlantedHectares": 1.2,
+    "plantingDate": "2026-02-12",
+    "expectedHarvestDate": "2026-06-01",
+    "actualHarvestDate": null,
+    "status": "Growing",
+    "yieldKg": null,
+    "notes": "Feed-grade corn planted on terrace plots."
+  },
+  {
+    "id": 5,
+    "farmId": 3,
+    "name": "Organic Lowland Rice",
+    "variety": "NSIC Rc 222 (Tubigan 18)",
+    "areaPlantedHectares": 2.5,
+    "plantingDate": "2026-01-05",
+    "expectedHarvestDate": "2026-04-25",
+    "actualHarvestDate": null,
+    "status": "Flowering",
+    "yieldKg": null,
+    "notes": "Irrigated paddy, utilizing duck manure & compost."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "farmerId": 1,
+    "name": "Green Valley Farm",
+    "location": "Purok 4, Malaybalay, Bukidnon",
+    "sizeHectares": 3.5,
+    "soilType": "Loamy Soil",
+    "soilDescription": "Deep, well-drained dark loam rich in organic matter; ideal for sweet corn and highland vegetables.",
+    "status": "Active",
+    "description": "Highland vegetable plot and free-range livestock pasture.",
+    "createdAt": "2026-01-20T08:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "farmerId": 1,
+    "name": "Sunrise Agro-Pasture",
+    "location": "Upper Casisang, Malaybalay, Bukidnon",
+    "sizeHectares": 2.0,
+    "soilType": "Clay Loam",
+    "soilDescription": "Slightly sticky red-brown clay loam with strong moisture retention on gentle terraced slopes.",
+    "status": "Active",
+    "description": "Terraced corn plantation and cattle grazing paddock.",
+    "createdAt": "2026-02-05T09:15:00.000Z"
+  },
+  {
+    "id": 3,
+    "farmerId": 2,
+    "name": "Riverbend Organic Fields",
+    "location": "Valencia, Bukidnon",
+    "sizeHectares": 4.2,
+    "soilType": "Alluvial Silt",
+    "soilDescription": "Fertile river-deposited silty soil along Pulangi basin; retains irrigation water well for lowland paddy rice.",
+    "status": "Active",
+    "description": "Irrigated organic rice paddies and tilapia pond.",
+    "createdAt": "2026-02-10T11:00:00.000Z"
+  }
+]

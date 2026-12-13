@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Crop Sales", "type": "Income", "description": "Revenue from harvested grains, vegetables, and fruits" },
+  { "id": 2, "name": "Livestock & Dairy Sales", "type": "Income", "description": "Revenue from live animals, milk, eggs, and wool" },
+  { "id": 3, "name": "Agri-Tourism & Other Income", "type": "Income", "description": "Farm tours, training, and miscellaneous revenue" },
+  { "id": 4, "name": "Seeds & Planting Materials", "type": "Expense", "description": "Purchase of hybrid seeds, tubers, and seedlings" },
+  { "id": 5, "name": "Fertilizers & Soil Conditioners", "type": "Expense", "description": "Organic and chemical soil amendments" },
+  { "id": 6, "name": "Crop Protection & Pesticides", "type": "Expense", "description": "Herbicides, biological controls, and insecticides" },
+  { "id": 7, "name": "Hired Labor & Machinery Rental", "type": "Expense", "description": "Field labor, plowing rental, hauling services" },
+  { "id": 8, "name": "Animal Feed & Nutrition", "type": "Expense", "description": "Silage, salt licks, concentrates, and fodder" },
+  { "id": 9, "name": "Veterinary & Medicine", "type": "Expense", "description": "Vaccinations, dewormers, and vet visit fees" },
+  { "id": 10, "name": "Tools, Fuel & Maintenance", "type": "Expense", "description": "Irrigation pump fuel, hand tools, maintenance" }
+]
